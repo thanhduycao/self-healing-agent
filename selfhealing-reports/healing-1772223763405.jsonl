@@ -1,0 +1,1 @@
+{"ts":"2026-02-27T20:22:59.982Z","healed":true,"originalSelector":"css=button#sign-in","chosenSelector":{"selector":"css=button#submit","confidence":0.5,"reason":"Common testid fallback"},"tried":[{"selector":"css=button#submit","confidence":0.5,"reason":"Common testid fallback"}],"reason":"Common testid fallback","url":"https://practicetestautomation.com/practice-test-login/"}
